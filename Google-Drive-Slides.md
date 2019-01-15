@@ -13,4 +13,4 @@ Create, edit and collaborate with others on presentations from your PC, smartpho
 - Open, edit and save PowerPoint files.
 
 # Prerequisites
-You can run drive from your web browser or via the app on your smartphone/tablet/PC. You must log in to your google account in order to have access to drive.
+You can run Google Drive Slides from your web browser or via the app on your PC/smartphone or tablet. You can create a new account in Google or log in to an existing google account in order be able to use it.
