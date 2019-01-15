@@ -15,4 +15,4 @@ With Drive, you can:
 - Access pictures and videos from Google Photos.
 
 # Prerequisites
-You can run drive from your web browser or with the app on your smartphone/tablet/PC. You must log in to your google account in order to have access to drive.
+You can run drive from your web browser or via the app on your smartphone/tablet/PC. You must log in to your google account in order to have access to drive.
